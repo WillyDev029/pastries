@@ -1,4 +1,4 @@
-import Image from "next/image";
+﻿import Image from "next/image";
 import { ArrowDown } from "lucide-react";
 import { orderMessage, site, whatsappLink } from "@/lib/site";
 
@@ -17,7 +17,7 @@ export default function Hero() {
       <div className="absolute inset-0 bg-gradient-to-t from-[#2a1810]/70 via-transparent to-[#2a1810]/20" />
 
       <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-col px-5 pb-16 pt-32 sm:px-8 sm:pb-20 lg:px-10 lg:pb-24">
-        <p className="section-kicker text-[#E8D3BB]">Artisan Bakery &bull; Lagos</p>
+        <p className="section-kicker text-[#E8D3BB]">Artisan Bakery &bull; New York</p>
         <h1 className="mt-6 max-w-4xl font-serif text-5xl leading-[0.95] tracking-tight text-[#FBF7F2] sm:text-6xl lg:text-7xl xl:text-[5.5rem]">
           A Little Taste of{" "}
           <span className="italic text-[#EBCFAF]">Something Beautiful.</span>

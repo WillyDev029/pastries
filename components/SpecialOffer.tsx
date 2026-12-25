@@ -1,6 +1,6 @@
-import Image from "next/image";
+﻿import Image from "next/image";
 import Reveal from "./Reveal";
-import { formatNaira, orderMessage, whatsappLink } from "@/lib/site";
+import { formatPrice, orderMessage, whatsappLink } from "@/lib/site";
 
 export default function SpecialOffer() {
   const boxName = "Assorted Pastry Box";
@@ -28,7 +28,7 @@ export default function SpecialOffer() {
               treating yourself to something special.
             </p>
             <div className="mt-8 flex items-end gap-3">
-              <span className="font-serif text-3xl text-chocolate">{formatNaira(15000)}</span>
+              <span className="font-serif text-3xl text-chocolate">{formatPrice(45)}</span>
               <span className="mb-1 text-sm text-chocolate-light">per box</span>
             </div>
             <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center">

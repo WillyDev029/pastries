@@ -1,4 +1,4 @@
-import { Instagram, Mail, MapPin, Phone } from "lucide-react";
+﻿import { Instagram, Mail, MapPin, Phone } from "lucide-react";
 import { navLinks, site } from "@/lib/site";
 
 export default function Footer() {

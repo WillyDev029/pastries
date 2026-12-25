@@ -1,6 +1,6 @@
-# Maison Pâtisserie
+﻿# Maison PÃ¢tisserie
 
-A premium, responsive landing page for **Maison Pâtisserie** — an artisan pastry brand. Built with Next.js (App Router), TypeScript, and Tailwind CSS.
+A premium, responsive landing page for **Maison PÃ¢tisserie** â€” an artisan pastry brand. Built with Next.js (App Router), TypeScript, and Tailwind CSS.
 
 ## Features
 
@@ -56,11 +56,11 @@ Most brand and contact details are centralized in `lib/site.ts` and can be overr
 
 | Variable | Description | Default |
 |---|---|---|
-| `NEXT_PUBLIC_BRAND_NAME` | Brand name | `Maison Pâtisserie` |
-| `NEXT_PUBLIC_WHATSAPP_NUMBER` | WhatsApp number (digits, with country code) | `2348000000000` |
+| `NEXT_PUBLIC_BRAND_NAME` | Brand name | `Maison PÃ¢tisserie` |
+| `NEXT_PUBLIC_WHATSAPP_NUMBER` | WhatsApp number (digits, with country code) | `15550000000` |
 | `NEXT_PUBLIC_INSTAGRAM_URL` | Instagram profile URL | `https://instagram.com/maisonpatisserie` |
-| `NEXT_PUBLIC_PHONE` | Display phone number | `+234 800 000 0000` |
-| `NEXT_PUBLIC_LOCATION` | Location label | `Lagos, Nigeria` |
+| `NEXT_PUBLIC_PHONE` | Display phone number | `+1 (555) 000-0000` |
+| `NEXT_PUBLIC_LOCATION` | Location label | `New York, NY, USA` |
 | `NEXT_PUBLIC_EMAIL` | Contact email | `hello@maisonpatisserie.com` |
 
 To customize products, prices, testimonials, and features, edit `lib/site.ts`.
@@ -112,7 +112,7 @@ npm run lint
    - **Build Command:** `npm run build`
    - **Output:** (Next.js default)
    - **Install Command:** `npm install`
-4. (Optional) Add the environment variables from `.env.example` in **Project Settings → Environment Variables**.
+4. (Optional) Add the environment variables from `.env.example` in **Project Settings â†’ Environment Variables**.
 5. Click **Deploy**.
 
 ### Deploy with Vercel CLI (alternative)
@@ -127,3 +127,4 @@ vercel
 - WhatsApp ordering uses `https://wa.me/<number>` with a prefilled message (no backend required).
 - The contact form validates input and opens the visitor's mail client via `mailto:` with the message prefilled.
 - Product/contact images are loaded from Unsplash and optimized through Next.js image optimization.
+

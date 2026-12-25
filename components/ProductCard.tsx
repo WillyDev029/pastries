@@ -1,7 +1,7 @@
-import Image from "next/image";
+﻿import Image from "next/image";
 import { ShoppingBag } from "lucide-react";
 import type { Product } from "@/types";
-import { formatNaira, orderMessage, whatsappLink } from "@/lib/site";
+import { formatPrice, orderMessage, whatsappLink } from "@/lib/site";
 
 type Props = {
   product: Product;
@@ -24,7 +24,7 @@ export default function ProductCard({ product }: Props) {
         <div className="flex items-start justify-between gap-4">
           <h3 className="font-serif text-2xl leading-tight text-chocolate">{product.name}</h3>
           <p className="mt-1 shrink-0 text-sm font-semibold tracking-wide text-caramel-dark">
-            {formatNaira(product.price)}
+            {formatPrice(product.price)}
           </p>
         </div>
         <p className="mt-3 flex-1 text-[0.95rem] leading-7 text-chocolate-light">

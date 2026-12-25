@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { DM_Sans, Playfair_Display } from "next/font/google";
 import "./globals.css";
 import { site } from "@/lib/site";
@@ -18,7 +18,7 @@ const sans = DM_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL("https://maisonpatisserie.vercel.app"),
   title: {
-    default: `${site.brand} | Artisan Pastries in Lagos`,
+    default: `${site.brand} | Artisan Pastry Bakery in New York`,
     template: `%s | ${site.brand}`,
   },
   description: site.description,
@@ -28,16 +28,16 @@ export const metadata: Metadata = {
     "croissants",
     "cupcakes",
     "macarons",
-    "Lagos bakery",
+    "New York bakery",
     "Maison Pâtisserie",
-    "fresh pastries Nigeria",
+    "fresh pastries United States",
   ],
   authors: [{ name: site.brand }],
   openGraph: {
     title: `${site.brand} | Artisan Pastries`,
     description: site.description,
     type: "website",
-    locale: "en_NG",
+    locale: "en_US",
     siteName: site.brand,
   },
   twitter: {
